@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="palworld-bot Discord preview: /status online embed and /desligar graceful shutdown with automatic ZIP backup">
+  <defs>
+    <linearGradient id="pwCleanBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="960" height="380" rx="16" fill="url(#pwCleanBg)" stroke="#334155" stroke-opacity="0.7"/>
+
+  <!-- LEFT CARD: /status (Online) -->
+  <g transform="translate(28, 28)">
+    <rect width="440" height="324" rx="12" fill="#313338" stroke="#1e1f22" stroke-width="1.5"/>
+
+    <!-- Header -->
+    <rect width="440" height="40" rx="12" fill="#2b2d31"/>
+    <rect y="28" width="440" height="12" fill="#2b2d31"/>
+    <line x1="0" y1="40" x2="440" y2="40" stroke="#1e1f22"/>
+    <text x="18" y="25" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#949ba4">#</text>
+    <text x="33" y="25" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f2f3f5">palworld-server</text>
+    <rect x="358" y="10" width="64" height="20" rx="5" fill="#5865F2" fill-opacity="0.28"/>
+    <text x="369" y="24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#c9cdfb">/status</text>
+
+    <!-- Bot Identity -->
+    <circle cx="34" cy="68" r="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+    <polygon points="34,60 40,68 34,76 28,68" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="58" y="72.5" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f2f3f5">palworld-bot</text>
+    <rect x="148" y="60" width="36" height="16" rx="4" fill="#5865F2"/>
+    <text x="155" y="71.5" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">APP</text>
+
+    <!-- Online Embed -->
+    <rect x="20" y="94" width="400" height="210" rx="6" fill="#2b2d31"/>
+    <rect x="20" y="94" width="4.5" height="210" rx="2" fill="#2ecc71"/>
+
+    <circle cx="44" cy="120" r="6" fill="#2ecc71"/>
+    <text x="58" y="125" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f2f3f5">Palworld — Online</text>
+
+    <!-- Players -->
+    <text x="38" y="155" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">Jogadores (2/32)</text>
+    <text x="38" y="174" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#f2f3f5">Lennon <tspan fill="#949ba4">(Nv. 42)</tspan>  ·  Player B <tspan fill="#949ba4">(Nv. 39)</tspan></text>
+
+    <!-- Uptime + FPS -->
+    <text x="38" y="206" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">Tempo ligado</text>
+    <text x="38" y="224" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#f2f3f5">2h 18min</text>
+
+    <text x="180" y="206" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">FPS</text>
+    <text x="180" y="224" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#34d399">60 FPS</text>
+
+    <text x="278" y="206" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">Auto-shutdown</text>
+    <text x="278" y="224" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#f2f3f5">30 min ocioso</text>
+
+    <!-- Connection Address -->
+    <text x="38" y="256" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">Conexão (UDP :8211)</text>
+    <rect x="38" y="264" width="224" height="24" rx="4" fill="#1e1f22"/>
+    <text x="48" y="280" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#e2e8f0">exemplo.gl.at.ply.gg:12345</text>
+  </g>
+
+  <!-- RIGHT CARD: /desligar (Safe Shutdown + Backup) -->
+  <g transform="translate(492, 28)">
+    <rect width="440" height="324" rx="12" fill="#313338" stroke="#1e1f22" stroke-width="1.5"/>
+
+    <!-- Header -->
+    <rect width="440" height="40" rx="12" fill="#2b2d31"/>
+    <rect y="28" width="440" height="12" fill="#2b2d31"/>
+    <line x1="0" y1="40" x2="440" y2="40" stroke="#1e1f22"/>
+    <text x="18" y="25" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#949ba4">#</text>
+    <text x="33" y="25" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f2f3f5">palworld-server</text>
+    <rect x="342" y="10" width="80" height="20" rx="5" fill="#5865F2" fill-opacity="0.28"/>
+    <text x="352" y="24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#c9cdfb">/desligar</text>
+
+    <!-- Player Guard Card -->
+    <rect x="20" y="58" width="400" height="64" rx="6" fill="#2b2d31"/>
+    <rect x="20" y="58" width="4.5" height="64" rx="2" fill="#f59e0b"/>
+    <text x="38" y="81" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#fbbf24">Proteção de jogadores online</text>
+    <text x="38" y="104" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#dbdee1">Bloqueia se houver alguém jogando (ou envia aviso no jogo)</text>
+
+    <!-- Clean 3-Step Flow Pills -->
+    <g transform="translate(20, 138)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600" text-anchor="middle">
+      <rect x="0" y="0" width="116" height="28" rx="6" fill="#1e293b" stroke="#334155"/>
+      <text x="58" y="18" fill="#e2e8f0">1. API /save</text>
+
+      <text x="129" y="18" font-family="ui-sans-serif, Arial, sans-serif" font-size="13" fill="#64748b">→</text>
+
+      <rect x="142" y="0" width="118" height="28" rx="6" fill="#1e293b" stroke="#334155"/>
+      <text x="201" y="18" fill="#fde68a">2. /shutdown</text>
+
+      <text x="273" y="18" font-family="ui-sans-serif, Arial, sans-serif" font-size="13" fill="#64748b">→</text>
+
+      <rect x="286" y="0" width="114" height="28" rx="6" fill="#1e293b" stroke="#10b981"/>
+      <text x="343" y="18" fill="#6ee7b7">3. Backup .zip</text>
+    </g>
+
+    <!-- Stopped & Backup Embed -->
+    <rect x="20" y="182" width="400" height="122" rx="6" fill="#2b2d31"/>
+    <rect x="20" y="182" width="4.5" height="122" rx="2" fill="#10b981"/>
+
+    <circle cx="44" cy="208" r="6" fill="#ef4444"/>
+    <text x="58" y="213" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">Desligado com segurança</text>
+    <text x="38" y="237" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#dbdee1">Mundo salvo e encerrado sem force-kill.</text>
+
+    <text x="38" y="266" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#b5bac1">Backup automático</text>
+    <rect x="38" y="273" width="218" height="22" rx="4" fill="#1e1f22"/>
+    <text x="46" y="288" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#6ee7b7">palworld-backup-2026-12-28.zip</text>
+    <text x="266" y="288" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#dbdee1">48.6 MB</text>
+  </g>
+</svg>

@@ -17,13 +17,7 @@ Bot de Discord em **Node.js + TypeScript (`discord.js` v14)** para ligar, deslig
 
 ## Tour visual
 
-**Painel `/status`** — estado do servidor, jogadores online, FPS, endereço de conexão, inatividade e último backup em um único embed.
-
-![Painel /status do palworld-bot no Discord](docs/images/tour-palworld-status.svg)
-
-**Shutdown seguro & backups rotativos** — bloqueio automático com jogadores online, sequência `save` → `shutdown` via REST API (sem force-kill) e compactação `.zip` com retenção.
-
-![Fluxo de shutdown seguro e backup .zip no Discord](docs/images/tour-palworld-shutdown.svg)
+![Painel /status e fluxo /desligar do palworld-bot no Discord](docs/images/tour-palworld.svg)
 
 ## Como funciona
 

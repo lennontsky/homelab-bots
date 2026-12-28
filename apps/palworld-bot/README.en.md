@@ -17,13 +17,7 @@ Self-hosted Discord bot in **Node.js + TypeScript (`discord.js` v14)** to start,
 
 ## Visual tour
 
-**`/status` embed** — live state, connected players, server FPS, connection address, inactivity timer, and latest backup in one embed.
-
-![palworld-bot /status embed on Discord](docs/images/tour-palworld-status.svg)
-
-**Safe shutdown & rotating backups** — active-player guard, graceful REST API `save` → `shutdown` sequence (never force-killed), and rotating `.zip` world archives.
-
-![Safe shutdown and rotating ZIP backup flow on Discord](docs/images/tour-palworld-shutdown.svg)
+![palworld-bot /status and /desligar Discord preview](docs/images/tour-palworld.svg)
 
 ## How it works
 

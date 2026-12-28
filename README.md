@@ -61,9 +61,7 @@ flowchart TB
 
 ### `palworld-bot` — Orquestração de Game Server sob demanda
 
-![Painel /status do palworld-bot no Discord](apps/palworld-bot/docs/images/tour-palworld-status.svg)
-
-![Proteção de jogadores online, shutdown gracioso via REST API e backup .zip](apps/palworld-bot/docs/images/tour-palworld-shutdown.svg)
+![Painel /status e fluxo /desligar do palworld-bot no Discord](apps/palworld-bot/docs/images/tour-palworld.svg)
 
 ## Decisões de engenharia & segurança
 

@@ -61,9 +61,7 @@ flowchart TB
 
 ### `palworld-bot` — On-demand game server orchestration
 
-![palworld-bot /status embed on Discord](apps/palworld-bot/docs/images/tour-palworld-status.svg)
-
-![Active-player shutdown guard, graceful REST save/shutdown, and rotating ZIP backup](apps/palworld-bot/docs/images/tour-palworld-shutdown.svg)
+![palworld-bot /status and /desligar Discord preview](apps/palworld-bot/docs/images/tour-palworld.svg)
 
 ## Engineering & security highlights
 
