@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-label="100% local receipt OCR pipeline and interactive Discord bill-matching confirmation embed">
+  <defs>
+    <linearGradient id="bgOCR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="460" rx="16" fill="url(#bgOCR)" stroke="#334155" stroke-opacity="0.7"/>
+
+  <!-- Column Headers -->
+  <text x="32" y="34" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="0.8">1. 100% LOCAL PIPELINE (#financas-pf)</text>
+  <text x="418" y="34" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="0.8">2. DISCORD INTERACTIVE CONFIRMATION</text>
+
+  <!-- Left Column: Upload Pill + 3 Pipeline Stages -->
+  <g transform="translate(32, 54)">
+    <!-- Upload Pill -->
+    <rect width="328" height="62" rx="10" fill="#2b2d31" stroke="#475569"/>
+    <rect x="14" y="13" width="32" height="36" rx="5" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-opacity="0.7"/>
+    <text x="20" y="35" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700" fill="#fca5a5">PDF</text>
+    <text x="58" y="29" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#f2f3f5">comprovante-energia.pdf</text>
+    <text x="58" y="47" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="11" fill="#949ba4">142 KB  ·  uploaded by Member A</text>
+
+    <!-- Arrow 1 -->
+    <line x1="164" y1="62" x2="164" y2="90" stroke="#10B981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 1 -->
+    <g transform="translate(0, 96)">
+      <rect width="328" height="76" rx="10" fill="#1e293b" stroke="#334155"/>
+      <rect x="0" y="14" width="3" height="48" rx="1.5" fill="#38bdf8"/>
+      <text x="16" y="28" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">1. Archive to Volume</text>
+      <rect x="16" y="38" width="280" height="22" rx="4" fill="#0f172a"/>
+      <text x="24" y="53" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#7dd3fc">/pf/2026/12/20261212-energia.pdf</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <line x1="164" y1="172" x2="164" y2="200" stroke="#10B981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 2 -->
+    <g transform="translate(0, 206)">
+      <rect width="328" height="76" rx="10" fill="#1e293b" stroke="#334155"/>
+      <rect x="0" y="14" width="3" height="48" rx="1.5" fill="#f59e0b"/>
+      <text x="16" y="28" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">2. Offline Extraction</text>
+      <text x="16" y="48" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#fde68a">unpdf · execFile(&#39;tesseract&#39;)</text>
+      <text x="16" y="64" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">No shell interpolation · zero cloud OCR API</text>
+    </g>
+
+    <!-- Arrow 3 -->
+    <line x1="164" y1="282" x2="164" y2="310" stroke="#10B981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 3 -->
+    <g transform="translate(0, 316)">
+      <rect width="328" height="76" rx="10" fill="#1e293b" stroke="#334155"/>
+      <rect x="0" y="14" width="3" height="48" rx="1.5" fill="#10B981"/>
+      <text x="16" y="28" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">3. Fuzzy Bill Matcher</text>
+      <rect x="234" y="13" width="76" height="20" rx="10" fill="#10B981" fill-opacity="0.18"/>
+      <text x="245" y="27" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">Score: 80</text>
+      <text x="16" y="48" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Exact amount match (R$ 189,90)</text>
+      <text x="16" y="64" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="11" fill="#94a3b8">+ keyword match on pending recurring bill</text>
+    </g>
+  </g>
+
+  <!-- Connecting Arrow Pipeline -> Discord Embed -->
+  <line x1="362" y1="398" x2="408" y2="264" stroke="#10B981" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowGreen)"/>
+
+  <!-- Right Column: Interactive Discord Embed -->
+  <g transform="translate(418, 54)">
+    <rect width="550" height="392" rx="12" fill="#313338" stroke="#1e1f22" stroke-width="1.5"/>
+
+    <!-- Bot header -->
+    <circle cx="34" cy="30" r="14" fill="#1e293b" stroke="#10B981" stroke-width="1.8"/>
+    <path d="M29 27 L34 30 L29 33" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="58" y="34" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f3f5">homelab-bot</text>
+    <rect x="147" y="21" width="38" height="16" rx="4" fill="#5865F2"/>
+    <text x="155" y="33" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff">APP</text>
+    <text x="194" y="33.5" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="11" fill="#949ba4">scope: personal (auto-mapped from channel)</text>
+
+    <!-- Embed -->
+    <rect x="24" y="54" width="502" height="218" rx="6" fill="#2b2d31"/>
+    <rect x="24" y="54" width="4.5" height="218" rx="2" fill="#10b981"/>
+
+    <text x="44" y="82" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">Comprovante recebido (PF)</text>
+
+    <!-- 3 Inline Fields -->
+    <g transform="translate(44, 108)" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif">
+      <text x="0" y="0" font-size="11.5" font-weight="700" fill="#b5bac1">Valor identificado</text>
+      <text x="0" y="19" font-size="13.5" font-weight="700" fill="#34d399">R$ 189,90</text>
+
+      <text x="168" y="0" font-size="11.5" font-weight="700" fill="#b5bac1">Data</text>
+      <text x="168" y="19" font-size="13.5" font-weight="600" fill="#f2f3f5">12/12/2026</text>
+
+      <text x="318" y="0" font-size="11.5" font-weight="700" fill="#b5bac1">Autor</text>
+      <text x="318" y="19" font-size="13.5" font-weight="600" fill="#f2f3f5">Member A</text>
+    </g>
+
+    <!-- Suggested Bill -->
+    <g transform="translate(44, 158)" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif">
+      <text x="0" y="0" font-size="11.5" font-weight="700" fill="#b5bac1">Conta sugerida / selecionada</text>
+      <text x="0" y="19" font-size="12.5" fill="#dbdee1"><tspan font-weight="700" fill="#f2f3f5">Energia Eletrica</tspan> (Conta fixa · dia 15 · prev. R$ 189,90)</text>
+    </g>
+
+    <!-- Recipient -->
+    <g transform="translate(44, 206)" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif">
+      <text x="0" y="0" font-size="11.5" font-weight="700" fill="#b5bac1">Recebedor lido</text>
+      <text x="0" y="19" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#e2e8f0">DISTRIBUIDORA DE ENERGIA S.A.</text>
+    </g>
+
+    <!-- Footer -->
+    <text x="44" y="254" font-family="ui-monospace, Consolas, monospace" font-size="10.2" fill="#949ba4">Arquivo salvo: pf/2026/12/20261212-energia.pdf</text>
+
+    <!-- 4 Action Buttons Row -->
+    <g transform="translate(24, 286)" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+      <rect x="0" y="0" width="128" height="36" rx="4" fill="#248046"/>
+      <path d="M16 18 L20 22 L27 14" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="22">Confirmar baixa</text>
+
+      <rect x="136" y="0" width="124" height="36" rx="4" fill="#5865F2"/>
+      <text x="158" y="22">Corrigir valor</text>
+
+      <rect x="268" y="0" width="132" height="36" rx="4" fill="#4e5058"/>
+      <text x="290" y="22">Lancar avulso</text>
+
+      <rect x="408" y="0" width="94" height="36" rx="4" fill="#da373c"/>
+      <text x="429" y="22">Cancelar</text>
+    </g>
+
+    <!-- Select Menu Row -->
+    <g transform="translate(24, 334)">
+      <rect width="502" height="38" rx="4" fill="#1e1f22" stroke="#111214"/>
+      <text x="16" y="23.5" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#949ba4">Escolher conta fixa ou parcela de divida...</text>
+      <path d="M474 16 L480 22 L486 16" fill="none" stroke="#b5bac1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

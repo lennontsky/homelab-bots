@@ -1,0 +1,21 @@
+{
+  "name": "homelab-bots",
+  "version": "1.0.0",
+  "description": "Modular TypeScript monorepo for self-hosted Discord bots: Linux homelab observability, local receipt OCR, and on-demand Palworld game server orchestration.",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.10.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm --filter @homelab-bots/core build && pnpm -r typecheck",
+    "test": "pnpm --filter @homelab-bots/core build && pnpm -r test",
+    "verify": "pnpm build && pnpm typecheck && pnpm test",
+    "dev:homelab": "pnpm --filter @homelab-bots/homelab-bot dev",
+    "dev:palworld": "pnpm --filter @homelab-bots/palworld-bot dev",
+    "register:homelab": "pnpm --filter @homelab-bots/homelab-bot register",
+    "register:palworld": "pnpm --filter @homelab-bots/palworld-bot register"
+  }
+}

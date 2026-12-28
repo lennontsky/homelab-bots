@@ -1,0 +1,47 @@
+services:
+  docker-socket-proxy:
+    image: tecnativa/docker-socket-proxy:latest
+    container_name: homelab_docker_proxy
+    restart: unless-stopped
+    mem_limit: 32m
+    environment:
+      CONTAINERS: 1
+      EVENTS: 1
+      INFO: 1
+      PING: 1
+      POST: 0
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - homelab_net
+
+  homelab-bot:
+    build:
+      context: ../..
+      dockerfile: apps/homelab-bot/Dockerfile
+    container_name: homelab_bot
+    restart: unless-stopped
+    mem_limit: 256m
+    depends_on:
+      - docker-socket-proxy
+    env_file:
+      - .env
+    volumes:
+      - /mnt/storage/comprovantes:/data/comprovantes
+      - homelab_bot_state:/data/state
+      - /proc/meminfo:/host/proc/meminfo:ro
+      - /proc/uptime:/host/proc/uptime:ro
+      - /proc/loadavg:/host/proc/loadavg:ro
+      - /proc/sys/kernel/random/boot_id:/host/proc/boot_id:ro
+      - /sys/devices/virtual/thermal:/host/thermal:ro
+      - /var/lib/smartmontools:/host/smartmontools:ro
+      - /mnt/storage/backups/backup-cron.log:/host/backup-cron.log:ro
+    networks:
+      - homelab_net
+
+volumes:
+  homelab_bot_state:
+
+networks:
+  homelab_net:
+    external: true

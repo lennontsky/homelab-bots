@@ -1,0 +1,32 @@
+{
+  "name": "@homelab-bots/palworld-bot",
+  "version": "1.0.0",
+  "description": "Self-hosted Discord bot for on-demand Palworld dedicated server orchestration, graceful REST shutdown, and ZIP save backups.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "register": "tsx src/register-commands.ts"
+  },
+  "dependencies": {
+    "@homelab-bots/core": "workspace:*",
+    "archiver": "^7.0.1",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/archiver": "^6.0.2",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
