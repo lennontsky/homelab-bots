@@ -30,25 +30,40 @@ flowchart TB
     PB -->|após saída graciosa| Zip
   end
 
+  subgraph DSTHost["Runtime 3 · Roadmap (Em planejamento)"]
+    DST["apps/dst-bot<br/>Don't Starve Together<br/>Master + Caves sob demanda"]
+  end
+
   Core -. "build-time workspace dep" .-> HB
   Core -. "build-time workspace dep" .-> PB
+  Core -. "planejado" .-> DST
+  style DSTHost stroke-dasharray: 5 5
 ```
 
 ## Workspaces
 
-| Pacote / App | Papel | Destaques técnicos | Documentação |
-| --- | --- | --- | --- |
-| [`packages/bot-core`](packages/bot-core) | Núcleo compartilhado (`@homelab-bots/core`) | Parsers de env em Zod, controle de acesso por guild/canal/cargo/usuário, registro de slash commands v10, envio seguro de mensagens, graceful shutdown e formatadores | — |
-| [`apps/homelab-bot`](apps/homelab-bot) | Observabilidade Linux + OCR financeiro | Monitoramento com histerese (`alert-state`), detecção de reboot via `boot_id`, dead-man's switch de backup/heartbeat, acesso Docker `:ro` via proxy (`POST: 0`), OCR 100% local (`unpdf` + `tesseract` sem shell) | [README](apps/homelab-bot/README.md) · [Arquitetura](apps/homelab-bot/docs/homelab-architecture.md) |
-| [`apps/palworld-bot`](apps/palworld-bot) | Orquestração de servidor de Palworld sob demanda | `/ligar`, `/desligar [forcar]` e `/status`, bloqueio com jogadores online, shutdown gracioso via REST API (`save` → `shutdown`), auto-shutdown por inatividade, backup `.zip` com rotação e interface `ProcessMonitor` pronta para Docker | [README](apps/palworld-bot/README.md) · [Setup Windows](apps/palworld-bot/docs/setup-windows.md) · [Migração Linux/Docker](apps/palworld-bot/docs/migracao-linux-docker.md) |
+| Pacote / App | Papel | Status | Destaques técnicos | Documentação |
+| --- | --- | --- | --- | --- |
+| [`packages/bot-core`](packages/bot-core) | Núcleo compartilhado (`@homelab-bots/core`) | Ativo | Parsers de env em Zod, controle de acesso por guild/canal/cargo/usuário, registro de slash commands v10, envio seguro de mensagens, graceful shutdown e formatadores | — |
+| [`apps/homelab-bot`](apps/homelab-bot) | Observabilidade Linux + OCR financeiro | Em produção | Monitoramento com histerese (`alert-state`), detecção de reboot via `boot_id`, dead-man's switch de backup/heartbeat, acesso Docker `:ro` via proxy (`POST: 0`), OCR 100% local (`unpdf` + `tesseract` sem shell) | [README](apps/homelab-bot/README.md) · [Arquitetura](apps/homelab-bot/docs/homelab-architecture.md) |
+| [`apps/palworld-bot`](apps/palworld-bot) | Orquestração de servidor de Palworld sob demanda | Em produção | `/ligar`, `/desligar [forcar]` e `/status`, bloqueio com jogadores online, shutdown gracioso via REST API (`save` → `shutdown`), auto-shutdown por inatividade, backup `.zip` com rotação e interface `ProcessMonitor` pronta para Docker | [README](apps/palworld-bot/README.md) · [Setup Windows](apps/palworld-bot/docs/setup-windows.md) · [Migração Linux/Docker](apps/palworld-bot/docs/migracao-linux-docker.md) |
+| `apps/dst-bot` *(Don't Starve Together)* | Orquestração de servidor dedicado de DST sob demanda | Roadmap | Próximo bot planejado sobre `@homelab-bots/core`: controle de cluster **Master + Caves** sob demanda via Discord, save/shutdown gracioso, auto-shutdown por inatividade e backups automáticos de mundo | Em planejamento |
 
-## Tour visual (`homelab-bot`)
+## Tour visual
+
+### `homelab-bot` — Observabilidade Linux & OCR offline
 
 ![Painel /status no Discord](apps/homelab-bot/docs/images/tour-status.svg)
 
 ![Alertas com histerese e tail de logs](apps/homelab-bot/docs/images/tour-alerts-logs.svg)
 
 ![OCR offline de comprovantes no Discord](apps/homelab-bot/docs/images/tour-receipt-ocr.svg)
+
+### `palworld-bot` — Orquestração de Game Server sob demanda
+
+![Painel /status do palworld-bot no Discord](apps/palworld-bot/docs/images/tour-palworld-status.svg)
+
+![Proteção de jogadores online, shutdown gracioso via REST API e backup .zip](apps/palworld-bot/docs/images/tour-palworld-shutdown.svg)
 
 ## Decisões de engenharia & segurança
 

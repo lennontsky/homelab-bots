@@ -42,7 +42,7 @@ Adopt a **`pnpm` workspace monorepo** (`homelab-bots`) structured around:
 - **Zero security compromise:** `homelab-bot` keeps `POST: 0` on `docker-socket-proxy` and remains isolated on `homelab_net`; `palworld-bot` keeps its own Discord token, guild whitelist, and host lifecycle.
 - **Single source of truth for shared primitives:** access control, command registration, env parsing, and lifecycle management are tested once in `@homelab-bots/core` and reused everywhere.
 - **Unified quality gate:** a single CI pipeline verifies build, strict typechecking (`strict` + `noUncheckedIndexedAccess`), and all unit tests across every workspace.
-- **Low-friction extensibility:** adding a future bot (e.g., another game server or Home Assistant bridge) is a new folder under `apps/` with zero boilerplate setup.
+- **Low-friction extensibility:** adding a future bot — starting with the planned **`apps/dst-bot`** for on-demand **Don't Starve Together** (Master + Caves) server orchestration — is a new folder under `apps/` reusing `@homelab-bots/core` with zero boilerplate setup.
 
 ### Trade-offs
 - Container builds for an app (e.g. `apps/homelab-bot/Dockerfile`) use the monorepo root as build context and rely on `pnpm --filter ... deploy --prod` to produce a minimal, self-contained production image.

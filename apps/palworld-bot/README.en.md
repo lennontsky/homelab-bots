@@ -15,6 +15,16 @@ Self-hosted Discord bot in **Node.js + TypeScript (`discord.js` v14)** to start,
 - **Automatic `.zip` backups:** archives `Pal\Saved\SaveGames` and `PalWorldSettings.ini` after every safe shutdown (excluding `Logs/` and `Crashes/`) with configurable retention (`BACKUP_RETENTION_COUNT`).
 - **Strict access control:** commands only respond inside the configured `DISCORD_GUILD_ID` and `DISCORD_CHANNEL_ID`; start/stop require a whitelisted role or User ID.
 
+## Visual tour
+
+**`/status` embed** — live state, connected players, server FPS, connection address, inactivity timer, and latest backup in one embed.
+
+![palworld-bot /status embed on Discord](docs/images/tour-palworld-status.svg)
+
+**Safe shutdown & rotating backups** — active-player guard, graceful REST API `save` → `shutdown` sequence (never force-killed), and rotating `.zip` world archives.
+
+![Safe shutdown and rotating ZIP backup flow on Discord](docs/images/tour-palworld-shutdown.svg)
+
 ## How it works
 
 - **Stack:** Node.js 22+ (ESM), TypeScript 5.7 (`strict` + `noUncheckedIndexedAccess`), `discord.js` v14, Zod, `archiver`, and a **35-test Vitest unit suite** (7 test files covering config validation, access control, REST client, process monitor, state machine/server manager, inactivity monitor, and ZIP backup service).

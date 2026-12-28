@@ -15,6 +15,16 @@ Bot de Discord em **Node.js + TypeScript (`discord.js` v14)** para ligar, deslig
 - **Backup automático `.zip`**: compacta `Pal\Saved\SaveGames` e `PalWorldSettings.ini` após cada desligamento seguro (ignorando `Logs/` e `Crashes/`) com rotação configurável (`BACKUP_RETENTION_COUNT`).
 - **Controle de acesso estrito**: comandos só respondem no `DISCORD_GUILD_ID` e `DISCORD_CHANNEL_ID` configurados; `/ligar` e `/desligar` exigem cargo ou User ID na whitelist.
 
+## Tour visual
+
+**Painel `/status`** — estado do servidor, jogadores online, FPS, endereço de conexão, inatividade e último backup em um único embed.
+
+![Painel /status do palworld-bot no Discord](docs/images/tour-palworld-status.svg)
+
+**Shutdown seguro & backups rotativos** — bloqueio automático com jogadores online, sequência `save` → `shutdown` via REST API (sem force-kill) e compactação `.zip` com retenção.
+
+![Fluxo de shutdown seguro e backup .zip no Discord](docs/images/tour-palworld-shutdown.svg)
+
 ## Como funciona
 
 - **Stack:** Node.js 22+ (ESM), TypeScript 5.7 (`strict` + `noUncheckedIndexedAccess`), `discord.js` v14, Zod, `archiver` e suíte de **35 testes unitários em Vitest** (7 arquivos cobrindo configuração, controle de acesso, cliente REST, monitor de processo, gerenciador de estado, inatividade e backups).
